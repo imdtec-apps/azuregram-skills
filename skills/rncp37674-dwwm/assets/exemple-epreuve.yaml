@@ -1,0 +1,42 @@
+# Exemple fictif, construit pour la démonstration (le même que dans la présentation Skillvora).
+id: dwwm-demo-001
+titre: Sécuriser un formulaire de commande
+offre:
+  intitule: Développeur web, PME e-commerce
+  tache_citee: « corriger les bugs du tunnel de commande et sécuriser les formulaires »
+duree_minutes: 90
+blocs: [BC01, BC02]
+contexte: >
+  Le candidat reçoit un mini-site de vente. Le formulaire de commande accepte des
+  quantités négatives et laisse passer une injection SQL.
+consignes:
+  - Corriger le formulaire et le traitement côté serveur.
+  - Lancer les tests fournis et les faire passer.
+  - Expliquer ses choix en cinq lignes au plus.
+livrables:
+  - Le code corrigé, dans le dépôt fourni.
+  - Le résultat des tests.
+  - Un texte d'explication de cinq lignes au plus.
+criteres:
+  - id: K1
+    texte: Une quantité négative est refusée côté serveur.
+    competence: C7
+    verification: test automatique
+  - id: K2
+    texte: Les requêtes à la base de données sont paramétrées.
+    competence: C6
+    verification: lecture du code
+  - id: K3
+    texte: Le message d'erreur dit à l'utilisateur quoi corriger.
+    competence: C4
+    verification: essai à l'écran
+  - id: K4
+    texte: Les tests fournis passent.
+    competence: C7
+    verification: test automatique
+  - id: K5
+    texte: Le texte d'explication justifie chaque correction en cinq lignes au plus.
+    competence: transverse
+    verification: lecture du texte
+provenance: proposition-ia
+statut: a-valider
